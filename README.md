@@ -66,3 +66,4 @@ you are most likely to use or at least change ssh from port 22 to a random
 port.
 
 You can also specify you own username and password, run `sh setup.sh -h` for help.
+Making changes to the forked repository
